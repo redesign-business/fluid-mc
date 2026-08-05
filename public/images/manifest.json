@@ -1,0 +1,16 @@
+{
+  "sourceUrl": "http://www.fluid-mc.com/",
+  "images": [
+    {
+      "pageUrl": "https://www.fluid-mc.com/",
+      "pageTitle": "Boiler Service | Fluid Dynamics",
+      "sourceUrl": "https://static.wixstatic.com/media/ee176e_2a4c1183190846689ba4d3d0f8f13edd~mv2.jpg/v1/fill/w_213,h_160,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/black.jpg",
+      "alt": "black.jpg",
+      "context": "FD/MCBoiler Specialists / Mechanical Contractors​",
+      "linkHref": "https://www.fluid-mc.com/",
+      "localPath": "public/images/black-3e1ab9dc5d.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 7620
+    }
+  ]
+}
